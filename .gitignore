@@ -1,0 +1,12 @@
+# Compiled class files
+out/
+build/
+*.class
+
+# IntelliJ IDEA specific files
+.idea/
+*.iml
+*.iws
+
+# OS generated files
+.DS_Store
